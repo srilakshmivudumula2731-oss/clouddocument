@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Cloud-Based Secure Document Sharing System
 
 A robust, full-stack application built with React, Node.js, Express, and MongoDB. This system allows users to securely upload documents with AES-256 end-to-end encryption, generate UUID-based shareable links, and control access via PIN and OTP verification.
@@ -79,3 +80,6 @@ A robust, full-stack application built with React, Node.js, Express, and MongoDB
 - `pages/Upload.jsx`: Uses `FormData` to handle file selection and UI states for upload. Shows a sleek UI upon success with a copy-to-clipboard function.
 - `pages/ViewFile.jsx`: A multistep form (PIN -> OTP -> Download) handling the secure retrieval process.
 - `pages/Dashboard.jsx`: Polls the analytics endpoint to show real-time stats and the blockchain ledger simulation.
+=======
+# clouddocument
+>>>>>>> e76a6d89605269c6927e6f8c9a2f6f0d7b827f09
